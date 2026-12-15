@@ -1,7 +1,6 @@
-import React from 'react';
 import { useCounter } from '../hooks/useCounter';
 
-export const Counter: React.FC = () => {
+export const Counter = () => {
   const { count, inc, dec, rnd, reset } = useCounter();
 
   return (
