@@ -1,0 +1,51 @@
+.converter {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.converter h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #1a2b4a;
+}
+
+.converter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 420px;
+}
+
+.converter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.converter-field label {
+  font-size: 13px;
+  color: #7a8ba0;
+  font-weight: 500;
+}
+
+.converter-field input,
+.converter-field select {
+  width: 100%;
+}
+
+.converter-result {
+  margin-top: 16px;
+  padding: 16px;
+  background: #eaf3fc;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a2b4a;
+  text-align: center;
+}
+
+.converter-result span {
+  color: #4a90e2;
+}
